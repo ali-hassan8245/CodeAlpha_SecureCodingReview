@@ -1,0 +1,9 @@
+{
+  "name": "securescan-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SecureScan Pro is a static secure coding review dashboard.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

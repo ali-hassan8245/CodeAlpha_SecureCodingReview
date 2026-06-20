@@ -3,26 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Audit Report — CodeShield</title>
-  <meta name="description" content="Security audit report dashboard with identified vulnerabilities, severity levels, recommendations, and remediation checklist." />
-  <link rel="stylesheet" href="../style.css" />
+  <title>Risk Report — SecureScan Pro</title>
+  <meta name="description" content="SecureScan Pro risk report with findings, severity levels, recommendations, and a remediation checklist." />
+  <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/icons/shield.svg" />
 </head>
 <body>
-  <canvas id="matrix-canvas"></canvas>
-
   <nav class="navbar" id="navbar">
-    <a href="/dashboard/" class="nav-brand">
+    <a href="../index.html" class="nav-brand">
       <span class="brand-icon">🛡️</span>
-      <span>CodeShield</span>
+      <span>SecureScan Pro</span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="/dashboard/">Home</a></li>
-      <li><a href="/vulnerabilities/">Vulnerabilities</a></li>
-      <li><a href="/review/">Code Review</a></li>
-      <li><a href="/best-practices/">Best Practices</a></li>
-      <li><a href="/report/" class="active">Audit Report</a></li>
-      <li><a href="/challenge/">Challenge</a></li>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="./vulnerabilities.html">Vulnerabilities</a></li>
+      <li><a href="./review.html">Code Review</a></li>
+      <li><a href="./best-practices.html">Best Practices</a></li>
+      <li><a href="./report.html" class="active">Audit Report</a></li>
+      <li><a href="./challenge.html">Challenge</a></li>
     </ul>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -34,19 +32,18 @@
       <span class="section-tag">Security Audit</span>
       <h1 class="page-hero-title">Audit <span>Report</span></h1>
       <p class="page-hero-sub">
-        Summary of identified security vulnerabilities, severity ratings, recommendations,
-        and a remediation checklist from the manual code inspection.
+        Summary of the current security posture, risk scoring, recommendations, and remediation actions from the manual review.
       </p>
     </div>
 
     <section class="section">
 
       <!-- REPORT META -->
-      <div class="card reveal" style="margin-bottom:2.5rem;padding:1.5rem 2rem;">
+      <div class="card" style="margin-bottom:2.5rem;padding:1.5rem 2rem;">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.5rem;">
           <div>
             <div style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;font-family:var(--font-code);margin-bottom:0.3rem;">Report ID</div>
-            <div style="font-family:var(--font-code);color:var(--neon-green);font-size:0.88rem;">CS-AUDIT-2025-001</div>
+            <div style="font-family:var(--font-code);color:var(--neon-green);font-size:0.88rem;">SSP-RPT-2026-001</div>
           </div>
           <div>
             <div style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;font-family:var(--font-code);margin-bottom:0.3rem;">Audit Type</div>
@@ -69,13 +66,31 @@
           </div>
           <div>
             <div style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;font-family:var(--font-code);margin-bottom:0.3rem;">Auditor</div>
-            <div style="color:var(--text-primary);font-size:0.88rem;">CodeShield Team</div>
+            <div style="color:var(--text-primary);font-size:0.88rem;">SecureScan Pro Security Review</div>
           </div>
         </div>
       </div>
 
+      <div class="report-kpi">
+        <div class="metric-card">
+          <span class="metric-label">Risk Score</span>
+          <span class="metric-value" id="risk-score">--/100</span>
+          <span class="metric-note">Computed from current findings</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Overall Risk</span>
+          <span class="metric-value" id="risk-level">High</span>
+          <span class="metric-note">Based on severity and exposure</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-label">Findings</span>
+          <span class="metric-value">5</span>
+          <span class="metric-note">2 critical, 2 high, 1 medium</span>
+        </div>
+      </div>
+
       <!-- SUMMARY CARDS -->
-      <div class="report-summary reveal">
+      <div class="report-summary">
         <div class="summary-card">
           <span class="summary-number" style="color:var(--accent-red);">2</span>
           <span class="summary-label">Critical</span>
@@ -98,9 +113,14 @@
         </div>
       </div>
 
+      <div class="report-banner" style="margin-bottom:2rem;">
+        <h3>Security Comment</h3>
+        <p>The current exposure is dominated by unsafe output handling and hardcoded secrets. Those two issues should be addressed before any new feature work.</p>
+      </div>
+
       <!-- FINDINGS TABLE -->
-      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;" class="reveal">Findings Table</h2>
-      <div class="report-table-wrap reveal">
+      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;">Findings Table</h2>
+      <div class="report-table-wrap">
         <table class="report-table" id="findings-table">
           <thead>
             <tr>
@@ -158,8 +178,8 @@
       </div>
 
       <!-- RISK OVERVIEW -->
-      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;" class="reveal">Risk Overview</h2>
-      <div class="card reveal" style="margin-bottom:2.5rem;padding:2rem;">
+      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;">Risk Overview</h2>
+      <div class="card" style="margin-bottom:2.5rem;padding:2rem;">
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;align-items:center;">
           <div>
             <div style="margin-bottom:1.2rem;">
@@ -191,7 +211,7 @@
             </div>
           </div>
           <div style="text-align:center;">
-            <div style="font-family:var(--font-heading);font-size:3rem;font-weight:700;color:var(--accent-orange);text-shadow:0 0 20px rgba(255,140,66,0.4);">HIGH</div>
+            <div style="font-family:var(--font-heading);font-size:3rem;font-weight:700;color:var(--accent-orange);text-shadow:0 0 20px rgba(255,140,66,0.4);" id="risk-level-visual">HIGH</div>
             <div style="font-size:0.78rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-top:0.3rem;">Overall Risk Level</div>
             <div style="margin-top:1rem;font-size:0.82rem;color:var(--text-secondary);line-height:1.6;">
               2 of 5 findings have been remediated. Critical issues require immediate attention.
@@ -201,8 +221,8 @@
       </div>
 
       <!-- REMEDIATION CHECKLIST -->
-      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;" class="reveal">Remediation Checklist</h2>
-      <div class="checklist reveal">
+      <h2 style="font-family:var(--font-heading);font-size:1rem;color:var(--text-white);letter-spacing:1px;margin-bottom:1rem;">Remediation Checklist</h2>
+      <div class="checklist">
         <div class="check-item">
           <div class="check-box">✓</div>
           <span>Implement server-side input validation on all routes</span>
@@ -246,7 +266,7 @@
       </div>
 
       <!-- NEXT STEPS -->
-      <div class="card reveal" style="margin-top:2.5rem;border-color:rgba(0,255,65,0.2);background:var(--neon-green-faint);text-align:center;padding:2.5rem;">
+      <div class="card" style="margin-top:2.5rem;border-color:rgba(0,255,65,0.2);background:var(--neon-green-faint);text-align:center;padding:2.5rem;">
         <span style="font-size:2rem;display:block;margin-bottom:1rem;">📌</span>
         <h3 style="font-family:var(--font-heading);font-size:0.9rem;color:var(--neon-green);letter-spacing:1px;margin-bottom:0.8rem;">NEXT STEPS</h3>
         <p style="color:var(--text-secondary);font-size:0.88rem;line-height:1.7;max-width:580px;margin:0 auto 1.5rem;">
@@ -255,8 +275,8 @@
           pipeline to catch future vulnerabilities before they reach production.
         </p>
         <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-          <a href="/review/" class="btn btn-outline btn-sm">View Code Examples →</a>
-          <a href="/best-practices/" class="btn btn-outline btn-sm">Read Best Practices →</a>
+          <a href="../review/" class="btn btn-outline btn-sm">View Code Examples →</a>
+          <a href="../best-practices/" class="btn btn-outline btn-sm">Read Best Practices →</a>
         </div>
       </div>
 
@@ -264,18 +284,18 @@
   </div>
 
   <footer class="footer">
-    <div class="footer-brand">🛡️ CodeShield</div>
+    <div class="footer-brand">🛡️ SecureScan Pro</div>
     <div class="footer-links">
-      <a href="/dashboard/">Home</a>
-      <a href="/vulnerabilities/">Vulnerabilities</a>
-      <a href="/review/">Code Review</a>
-      <a href="/best-practices/">Best Practices</a>
-      <a href="/report/">Report</a>
-      <a href="/challenge/">Challenge</a>
+      <a href="../index.html">Home</a>
+      <a href="./vulnerabilities.html">Vulnerabilities</a>
+      <a href="./review.html">Code Review</a>
+      <a href="./best-practices.html">Best Practices</a>
+      <a href="./report.html">Report</a>
+      <a href="./challenge.html">Challenge</a>
     </div>
-    <p class="footer-text">CodeShield &mdash; Secure Coding Review Project &bull; 2025</p>
+    <p class="footer-text">SecureScan Pro &mdash; Secure Coding Review Platform &bull; 2026</p>
   </footer>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>

@@ -3,26 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Security Challenge — CodeShield</title>
+  <title>Security Challenge — SecureScan Pro</title>
   <meta name="description" content="Test your cybersecurity knowledge with an interactive quiz on identifying common coding vulnerabilities." />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/icons/shield.svg" />
 </head>
 <body>
-  <canvas id="matrix-canvas"></canvas>
-
   <nav class="navbar" id="navbar">
-    <a href="/dashboard/" class="nav-brand">
+    <a href="../index.html" class="nav-brand">
       <span class="brand-icon">🛡️</span>
-      <span>CodeShield</span>
+      <span>SecureScan Pro</span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="/dashboard/">Home</a></li>
-      <li><a href="/vulnerabilities/">Vulnerabilities</a></li>
-      <li><a href="/review/">Code Review</a></li>
-      <li><a href="/best-practices/">Best Practices</a></li>
-      <li><a href="/report/">Audit Report</a></li>
-      <li><a href="/challenge/" class="active">Challenge</a></li>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="./vulnerabilities.html">Vulnerabilities</a></li>
+      <li><a href="./review.html">Code Review</a></li>
+      <li><a href="./best-practices.html">Best Practices</a></li>
+      <li><a href="./report.html">Audit Report</a></li>
+      <li><a href="./challenge.html" class="active">Challenge</a></li>
     </ul>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -42,7 +40,7 @@
       <div class="quiz-container">
 
         <!-- PROGRESS -->
-        <div class="quiz-progress reveal" id="quiz-progress">
+        <div class="quiz-progress" id="quiz-progress">
           <div class="progress-info" id="progress-info">Question 1 of 8</div>
           <div class="progress-bar-wrap">
             <div class="progress-bar-fill" id="progress-bar" style="width:12.5%"></div>
@@ -51,7 +49,7 @@
         </div>
 
         <!-- QUIZ CARD -->
-        <div class="quiz-card reveal" id="quiz-card">
+        <div class="quiz-card" id="quiz-card">
           <div class="quiz-card-header">
             <span class="quiz-q-num" id="q-num">Question 01</span>
             <span class="badge badge-medium" id="q-category">General</span>
@@ -88,7 +86,7 @@
 
           <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:1.5rem;">
             <button class="btn btn-primary" id="restart-btn" onclick="restartQuiz()">🔄 Try Again</button>
-            <a href="/vulnerabilities/" class="btn btn-outline">Review Vulnerabilities →</a>
+            <a href="./vulnerabilities.html" class="btn btn-outline">Review Vulnerabilities →</a>
           </div>
 
           <div id="result-breakdown" style="text-align:left;"></div>
@@ -99,18 +97,18 @@
   </div>
 
   <footer class="footer">
-    <div class="footer-brand">🛡️ CodeShield</div>
+    <div class="footer-brand">🛡️ SecureScan Pro</div>
     <div class="footer-links">
-      <a href="/dashboard/">Home</a>
-      <a href="/vulnerabilities/">Vulnerabilities</a>
-      <a href="/review/">Code Review</a>
-      <a href="/best-practices/">Best Practices</a>
-      <a href="/report/">Report</a>
-      <a href="/challenge/">Challenge</a>
+      <a href="../index.html">Home</a>
+      <a href="./vulnerabilities.html">Vulnerabilities</a>
+      <a href="./review.html">Code Review</a>
+      <a href="./best-practices.html">Best Practices</a>
+      <a href="./report.html">Report</a>
+      <a href="./challenge.html">Challenge</a>
     </div>
-    <p class="footer-text">CodeShield &mdash; Secure Coding Review Project &bull; 2025</p>
+    <p class="footer-text">SecureScan Pro &mdash; Secure Coding Review Platform &bull; 2026</p>
   </footer>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>

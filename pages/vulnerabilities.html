@@ -3,27 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vulnerabilities — CodeShield</title>
+  <title>Vulnerabilities — SecureScan Pro</title>
   <meta name="description" content="Explore common web application vulnerabilities including SQL Injection, XSS, weak passwords, hardcoded credentials, and insecure input validation." />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/icons/shield.svg" />
 </head>
 <body>
-  <canvas id="matrix-canvas"></canvas>
-
   <!-- NAVBAR -->
   <nav class="navbar" id="navbar">
-    <a href="/dashboard/" class="nav-brand">
+    <a href="../index.html" class="nav-brand">
       <span class="brand-icon">🛡️</span>
-      <span>CodeShield</span>
+      <span>SecureScan Pro</span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="/dashboard/">Home</a></li>
-      <li><a href="/vulnerabilities/" class="active">Vulnerabilities</a></li>
-      <li><a href="/review/">Code Review</a></li>
-      <li><a href="/best-practices/">Best Practices</a></li>
-      <li><a href="/report/">Audit Report</a></li>
-      <li><a href="/challenge/">Challenge</a></li>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="./vulnerabilities.html" class="active">Vulnerabilities</a></li>
+      <li><a href="./review.html">Code Review</a></li>
+      <li><a href="./best-practices.html">Best Practices</a></li>
+      <li><a href="./report.html">Audit Report</a></li>
+      <li><a href="./challenge.html">Challenge</a></li>
     </ul>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -46,7 +44,7 @@
       <div class="vuln-grid">
 
         <!-- SQL INJECTION -->
-        <div class="vuln-card reveal reveal-delay-1" id="vuln-sqli">
+        <div class="vuln-card" id="vuln-sqli">
           <div class="vuln-card-header">
             <div>
               <div class="vuln-title">SQL Injection</div>
@@ -77,7 +75,7 @@
         </div>
 
         <!-- XSS -->
-        <div class="vuln-card reveal reveal-delay-2" id="vuln-xss">
+        <div class="vuln-card" id="vuln-xss">
           <div class="vuln-card-header">
             <div>
               <div class="vuln-title">Cross-Site Scripting (XSS)</div>
@@ -108,7 +106,7 @@
         </div>
 
         <!-- WEAK PASSWORDS -->
-        <div class="vuln-card reveal reveal-delay-3" id="vuln-weakpass">
+        <div class="vuln-card" id="vuln-weakpass">
           <div class="vuln-card-header">
             <div>
               <div class="vuln-title">Weak Passwords</div>
@@ -139,7 +137,7 @@
         </div>
 
         <!-- HARDCODED CREDENTIALS -->
-        <div class="vuln-card reveal reveal-delay-1" id="vuln-hardcode">
+        <div class="vuln-card" id="vuln-hardcode">
           <div class="vuln-card-header">
             <div>
               <div class="vuln-title">Hardcoded Credentials</div>
@@ -171,7 +169,7 @@
         </div>
 
         <!-- INSECURE INPUT VALIDATION -->
-        <div class="vuln-card reveal reveal-delay-2" id="vuln-input">
+        <div class="vuln-card" id="vuln-input">
           <div class="vuln-card-header">
             <div>
               <div class="vuln-title">Insecure Input Validation</div>
@@ -203,15 +201,15 @@
         </div>
 
         <!-- CTA CARD -->
-        <div class="vuln-card reveal reveal-delay-3" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:280px;background:var(--neon-green-faint);border-color:rgba(0,255,65,0.2);">
+        <div class="vuln-card" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:280px;background:var(--neon-green-faint);border-color:rgba(0,255,65,0.2);">
           <span style="font-size:2.5rem;margin-bottom:1rem;">🚀</span>
           <h3 style="font-family:var(--font-heading);font-size:0.9rem;color:var(--neon-green);letter-spacing:1px;margin-bottom:0.7rem;">READY TO LEARN MORE?</h3>
           <p style="color:var(--text-secondary);font-size:0.85rem;margin-bottom:1.5rem;line-height:1.6;">
             See vulnerable vs. secure code examples with step-by-step remediation.
           </p>
           <div style="display:flex;flex-direction:column;gap:0.7rem;width:100%;">
-            <a href="/review/" class="btn btn-primary btn-sm" id="btn-code-review">View Code Review →</a>
-            <a href="/challenge/" class="btn btn-outline btn-sm" id="btn-quiz">Take the Quiz</a>
+            <a href="../review/" class="btn btn-primary btn-sm" id="btn-code-review">View Code Review →</a>
+            <a href="../challenge/" class="btn btn-outline btn-sm" id="btn-quiz">Take the Quiz</a>
           </div>
         </div>
 
@@ -220,18 +218,18 @@
   </div>
 
   <footer class="footer">
-    <div class="footer-brand">🛡️ CodeShield</div>
+    <div class="footer-brand">🛡️ SecureScan Pro</div>
     <div class="footer-links">
-      <a href="/dashboard/">Home</a>
-      <a href="/vulnerabilities/">Vulnerabilities</a>
-      <a href="/review/">Code Review</a>
-      <a href="/best-practices/">Best Practices</a>
-      <a href="/report/">Report</a>
-      <a href="/challenge/">Challenge</a>
+      <a href="../index.html">Home</a>
+      <a href="./vulnerabilities.html">Vulnerabilities</a>
+      <a href="./review.html">Code Review</a>
+      <a href="./best-practices.html">Best Practices</a>
+      <a href="./report.html">Report</a>
+      <a href="./challenge.html">Challenge</a>
     </div>
-    <p class="footer-text">CodeShield &mdash; Secure Coding Review Project &bull; 2025</p>
+    <p class="footer-text">SecureScan Pro &mdash; Secure Coding Review Platform &bull; 2026</p>
   </footer>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>

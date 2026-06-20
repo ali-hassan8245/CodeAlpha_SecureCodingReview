@@ -1,197 +1,86 @@
-# 🛡️ CodeShield — Secure Coding Review Project
+# SecureScan Pro
 
-A beginner-friendly cybersecurity project focused on secure coding practices, vulnerability analysis, and manual code review techniques.
+SecureScan Pro is a static, enterprise-styled secure coding review dashboard for showcasing manual vulnerability analysis, remediation guidance, and security awareness training.
 
-CodeShield was developed as part of a Cyber Security Internship Task to demonstrate how common coding vulnerabilities can be identified, reviewed, and fixed using secure development practices.
+## What It Includes
 
----
-
-## 📋 Project Overview
-
-CodeShield is a multi-page static web application built using HTML, CSS, and JavaScript.
-
-The project demonstrates:
-
-- Identification of common security vulnerabilities
-- Manual secure code inspection methods
-- Vulnerable vs secure code comparisons
+- Vulnerability summaries with severity ratings
+- Secure vs vulnerable code comparison examples
+- A risk-scored audit report
 - Secure coding best practices
-- Remediation steps and recommendations
-- Interactive cybersecurity awareness quiz
+- An interactive security quiz with explanations
 
-The goal of the project is to help beginners understand how insecure coding practices can lead to security risks and how developers can write safer applications.
-
----
-
-## 🚀 Tech Stack
+## Tech Stack
 
 - HTML5
 - CSS3
 - JavaScript
+- Optional Node.js static server
 
----
-
-## 📁 Project Structure
+## Project Structure
 
 ```txt
-CodeShield/
-│
-├── dashboard/
-│   └── index.html
-│
-├── vulnerabilities/
-│   └── index.html
-│
-├── review/
-│   └── index.html
-│
-├── best-practices/
-│   └── index.html
-│
-├── report/
-│   └── index.html
-│
-├── challenge/
-│   └── index.html
-│
+SecureCodingReview/
+├── index.html
+├── pages/
+│   ├── vulnerabilities.html
+│   ├── review.html
+│   ├── best-practices.html
+│   ├── report.html
+│   └── challenge.html
 ├── assets/
-│   ├── icons/
-│   ├── images/
-│   └── backgrounds/
-│
-├── style.css
-├── script.js
-└── README.md
+│   ├── css/
+│   │   └── main.css
+│   └── js/
+│       └── app.js
+├── server.js
+├── package.json
+└── requirements.txt
 ```
 
----
+## How to Run
 
-## 🌐 Website Pages
+### Node.js local server
 
-### 🏠 Dashboard
-- Hero section
-- Cybersecurity project overview
-- Animated stats
-- Navigation to all sections
+1. Open a terminal in the project root.
+2. Run:
 
-### ⚠️ Vulnerabilities
-Covers common security vulnerabilities such as:
-- SQL Injection
-- Cross-Site Scripting (XSS)
-- Weak Passwords
-- Hardcoded Credentials
-- Insecure Input Validation
-
-Each vulnerability includes:
-- Explanation
-- Severity level
-- Prevention tips
-
-### 🔍 Secure Code Review
-Demonstrates:
-- Vulnerable code examples
-- Security risks
-- Secure coding fixes
-- Remediation steps
-
-Examples include:
-- Unsafe `innerHTML`
-- Hardcoded passwords
-- Weak validation logic
-
-### 🛡️ Best Practices
-Explains secure coding concepts like:
-- Strong passwords
-- MFA
-- Input sanitization
-- Secure authentication
-- Safe coding habits
-
-### 📊 Audit Report
-A simple cybersecurity audit dashboard showing:
-- Identified vulnerabilities
-- Severity indicators
-- Recommendations
-- Remediation checklist
-
-### 🎯 Challenge Quiz
-Interactive JavaScript quiz featuring:
-- Multiple-choice questions
-- Vulnerability identification
-- Score tracking
-- Final results display
-
----
-
-## 🎨 Design Features
-
-- Dark cybersecurity theme
-- Neon green glow effects
-- Responsive layout
-- Smooth hover animations
-- Beginner-friendly UI
-- Cyber-inspired design
-
----
-
-## 🔒 Security Concepts Covered
-
-This project demonstrates awareness of:
-- SQL Injection
-- Cross-Site Scripting (XSS)
-- Weak Authentication
-- Input Validation
-- Secure Coding Practices
-- Vulnerability Remediation
-
-The vulnerabilities were reviewed using manual code inspection methods.
-
----
-
-## ▶️ How to Run the Project
-
-### Option 1 — Open Directly
-Simply open:
-
-```txt
-dashboard/index.html
+```bash
+npm install
+npm start
 ```
 
-in your browser.
+3. Open [http://localhost:3000/](http://localhost:3000/) in your browser.
 
-### Option 2 — Use VS Code Live Server
-1. Install the Live Server extension
-2. Right-click `dashboard/index.html`
-3. Click:
-```txt
-Open with Live Server
+If `npm start` is blocked on Windows PowerShell because of execution policy settings, run:
+
+```bash
+node server.js
 ```
 
----
+### Open the static pages directly
 
-## 🌐 Live Demo
+Open [index.html](index.html) in your browser, or use VS Code Live Server for a quick preview. Secondary pages are in [pages/](pages/).
 
-https://codeshield-review.vercel.app/dashboard
+### Python
 
----
+```bash
+pip install -r requirements.txt
+```
 
-## 📂 GitHub Repository
+No Python dependencies are required for the current static build, but the file is included so the documented command succeeds.
 
-https://github.com/KarthikeshwarAnanthapur/CodeAlpha_SecureCodingReview
+## Key Security Themes
 
----
+- SQL injection prevention
+- XSS-safe DOM rendering
+- Hardcoded secret removal
+- Server-side validation
+- Password hashing and MFA guidance
+- Least-privilege and secure reporting practices
 
-## 👨‍💻 Author
+## Notes
 
-Developed by Karthikeshwar Ananthapur
-
-Cyber Security Internship — Task 3  
-Built using HTML, CSS, and JavaScript.
-
----
-
-## 📄 License
-
-This project was created for educational and internship purposes.
-
-Feel free to use it as a learning reference for cybersecurity awareness and secure coding concepts.
+- Project branding has been standardized to SecureScan Pro.
+- Navigation uses relative paths so the site works from a subfolder or local server.
+- The report page computes a simple risk score in the browser from the current findings table.

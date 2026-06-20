@@ -3,26 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Code Review — CodeShield</title>
+  <title>Code Review — SecureScan Pro</title>
   <meta name="description" content="Manually inspected code review examples showing vulnerable vs secure code for hardcoded passwords, unsafe innerHTML, and weak validation." />
-  <link rel="stylesheet" href="../style.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="icon" type="image/svg+xml" href="../assets/icons/shield.svg" />
 </head>
 <body>
-  <canvas id="matrix-canvas"></canvas>
-
   <nav class="navbar" id="navbar">
-    <a href="/dashboard/" class="nav-brand">
+    <a href="../index.html" class="nav-brand">
       <span class="brand-icon">🛡️</span>
-      <span>CodeShield</span>
+      <span>SecureScan Pro</span>
     </a>
     <ul class="nav-links" id="nav-links">
-      <li><a href="/dashboard/">Home</a></li>
-      <li><a href="/vulnerabilities/">Vulnerabilities</a></li>
-      <li><a href="/review/" class="active">Code Review</a></li>
-      <li><a href="/best-practices/">Best Practices</a></li>
-      <li><a href="/report/">Audit Report</a></li>
-      <li><a href="/challenge/">Challenge</a></li>
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="./vulnerabilities.html">Vulnerabilities</a></li>
+      <li><a href="./review.html" class="active">Code Review</a></li>
+      <li><a href="./best-practices.html">Best Practices</a></li>
+      <li><a href="./report.html">Audit Report</a></li>
+      <li><a href="./challenge.html">Challenge</a></li>
     </ul>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -41,7 +39,7 @@
     <section class="section">
 
       <!-- MANUAL INSPECTION NOTICE -->
-      <div class="review-intro reveal">
+      <div class="review-intro">
         <div class="review-intro-icon">🔬</div>
         <div>
           <h3>Manual Code Inspection Method</h3>
@@ -54,7 +52,7 @@
       </div>
 
       <!-- EXAMPLE 1: HARDCODED PASSWORDS -->
-      <div class="review-item reveal" id="review-hardcoded">
+      <div class="review-item" id="review-hardcoded">
         <div class="review-item-header">
           <div>
             <div class="review-item-title">Example 1 — Hardcoded Credentials</div>
@@ -123,7 +121,7 @@ module.exports <span class="op">=</span> config;
       </div>
 
       <!-- EXAMPLE 2: UNSAFE INNERHTML / XSS -->
-      <div class="review-item reveal" id="review-xss">
+      <div class="review-item" id="review-xss">
         <div class="review-item-header">
           <div>
             <div class="review-item-title">Example 2 — Unsafe innerHTML (XSS)</div>
@@ -191,7 +189,7 @@ module.exports <span class="op">=</span> config;
       </div>
 
       <!-- EXAMPLE 3: WEAK VALIDATION -->
-      <div class="review-item reveal" id="review-validation">
+      <div class="review-item" id="review-validation">
         <div class="review-item-header">
           <div>
             <div class="review-item-title">Example 3 — Weak Input Validation</div>
@@ -269,18 +267,18 @@ app.<span class="fn">post</span>(<span class="str">'/register'</span>, (req, res
   </div>
 
   <footer class="footer">
-    <div class="footer-brand">🛡️ CodeShield</div>
+    <div class="footer-brand">🛡️ SecureScan Pro</div>
     <div class="footer-links">
-      <a href="/dashboard/">Home</a>
-      <a href="/vulnerabilities/">Vulnerabilities</a>
-      <a href="/review/">Code Review</a>
-      <a href="/best-practices/">Best Practices</a>
-      <a href="/report/">Report</a>
-      <a href="/challenge/">Challenge</a>
+      <a href="../index.html">Home</a>
+      <a href="./vulnerabilities.html">Vulnerabilities</a>
+      <a href="./review.html">Code Review</a>
+      <a href="./best-practices.html">Best Practices</a>
+      <a href="./report.html">Report</a>
+      <a href="./challenge.html">Challenge</a>
     </div>
-    <p class="footer-text">CodeShield &mdash; Secure Coding Review Project &bull; 2025</p>
+    <p class="footer-text">SecureScan Pro &mdash; Secure Coding Review Platform &bull; 2026</p>
   </footer>
 
-  <script src="../script.js"></script>
+  <script src="../assets/js/app.js"></script>
 </body>
 </html>

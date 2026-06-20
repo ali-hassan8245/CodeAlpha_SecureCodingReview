@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SecureScan Pro — Secure Coding Review Dashboard</title>
+  <meta name="description" content="SecureScan Pro is an enterprise-style secure coding review dashboard for vulnerability analysis, secure coding guidance, and remediation tracking." />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/icons/shield.svg" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-brand">
+      <span class="brand-icon">🛡️</span>
+      <span>SecureScan Pro</span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="pages/vulnerabilities.html">Vulnerabilities</a></li>
+      <li><a href="pages/review.html">Code Review</a></li>
+      <li><a href="pages/best-practices.html">Best Practices</a></li>
+      <li><a href="pages/report.html">Audit Report</a></li>
+      <li><a href="pages/challenge.html">Challenge</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="page-wrapper">
+    <section class="dashboard-hero">
+      <div class="dashboard-shell">
+        <div class="hero-panel">
+          <div class="hero-kicker">Enterprise Security Review Platform</div>
+          <h1 class="hero-title" style="margin-top:1rem;"># SecureScan Pro</h1>
+          <p class="hero-subtitle">Secure Coding Intelligence</p>
+          <p class="hero-description">
+            A portfolio-ready cybersecurity dashboard for manual review, vulnerability triage,
+            remediation guidance, and security awareness training.
+          </p>
+          <div class="hero-buttons">
+            <a href="pages/vulnerabilities.html" class="btn btn-primary" id="btn-explore">Explore Findings</a>
+            <a href="pages/report.html" class="btn btn-outline" id="btn-report">Open Risk Report</a>
+          </div>
+          <div class="hero-metric-grid">
+            <div class="metric-card">
+              <span class="metric-label">Findings</span>
+              <span class="metric-value">5</span>
+              <span class="metric-note">Priority issues under review</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Risk Score</span>
+              <span class="metric-value">82/100</span>
+              <span class="metric-note">High exposure, remediation needed</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-label">Coverage</span>
+              <span class="metric-value">10</span>
+              <span class="metric-note">Secure coding controls tracked</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="insight-panel">
+          <div class="insight-card">
+            <h3>Security Posture</h3>
+            <p>The platform highlights critical coding flaws, assigns risk, and surfaces remediation steps in a readable executive format.</p>
+            <div style="margin-top:1rem;display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <span class="status-chip">Manual Review</span>
+              <span class="risk-pill">High Risk</span>
+            </div>
+          </div>
+          <div class="insight-card">
+            <h3>Current Priorities</h3>
+            <ul style="padding-left:1rem; margin:0;">
+              <li>Replace unsafe DOM rendering with safe text APIs.</li>
+              <li>Move secrets out of source code and into environment storage.</li>
+              <li>Use server-side validation and parameterized queries.</li>
+            </ul>
+          </div>
+          <div class="insight-card">
+            <h3>Automated Notes</h3>
+            <p>Risk scoring, reporting, and quiz feedback are generated directly in the browser without exposing untrusted HTML.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW FEATURES -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">What We Cover</span>
+        <h2 class="section-title">Project <span>Overview</span></h2>
+        <p class="section-subtitle">This dashboard presents secure coding findings, risk context, and remediation guidance in a professional format.</p>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="feature-card">
+          <span class="feature-icon">🔎</span>
+          <h3 class="feature-title">Finding Triage</h3>
+          <p class="feature-desc">Identify common security vulnerabilities in web application code including SQL Injection, XSS, secrets exposure, and validation flaws.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🧪</span>
+          <h3 class="feature-title">Manual Code Inspection</h3>
+          <p class="feature-desc">Review source code line by line to detect insecure patterns, unsafe function calls, and hardcoded secrets.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🛠️</span>
+          <h3 class="feature-title">Remediation Guidance</h3>
+          <p class="feature-desc">Receive clear, actionable fixes with before/after secure code examples for every vulnerability.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">📋</span>
+          <h3 class="feature-title">Audit Reporting</h3>
+          <p class="feature-desc">Track severity, risk level, and remediation status with a concise executive-style security report.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">✅</span>
+          <h3 class="feature-title">Best Practices</h3>
+          <p class="feature-desc">Recommendations for secure authentication, input validation, password policies, and secrets management.</p>
+        </div>
+        <div class="feature-card">
+          <span class="feature-icon">🎯</span>
+          <h3 class="feature-title">Interactive Quiz</h3>
+          <p class="feature-desc">Test your knowledge with a security quiz that provides immediate explanations and scoring.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK INTRO -->
+    <section class="section" style="padding-top:0">
+      <div class="card" style="max-width:700px;margin:0 auto;text-align:center;padding:2.5rem;">
+        <span style="font-size:2.5rem;display:block;margin-bottom:1rem;">🔐</span>
+          <h3 style="font-family:var(--font-heading);font-size:1rem;color:var(--neon-green);letter-spacing:1px;margin-bottom:0.8rem;">WHY SECURE CODING MATTERS</h3>
+        <p style="color:var(--text-secondary);font-size:0.9rem;line-height:1.8;">
+          Insecure code is one of the leading causes of data breaches, application failures, and cyber attacks.
+          By identifying vulnerabilities early in the development cycle — through techniques like manual code
+          review and static analysis — developers can significantly reduce security risks before software reaches production.
+        </p>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="pages/vulnerabilities.html" class="btn btn-outline btn-sm">View Vulnerabilities →</a>
+          <a href="pages/challenge.html" class="btn btn-outline btn-sm">Take the Quiz →</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-brand">🛡️ SecureScan Pro</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="pages/vulnerabilities.html">Vulnerabilities</a>
+      <a href="pages/review.html">Code Review</a>
+      <a href="pages/best-practices.html">Best Practices</a>
+      <a href="pages/report.html">Report</a>
+      <a href="pages/challenge.html">Challenge</a>
+    </div>
+    <p class="footer-text">
+      SecureScan Pro &mdash; Secure Coding Review Platform &bull; 2026
+    </p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
